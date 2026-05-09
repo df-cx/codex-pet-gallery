@@ -1,59 +1,60 @@
-# Codex Desktop Pet Gallery / Codex 桌宠画廊
+# Codex Desktop Pet Gallery
 
-一组适配 Codex 桌面宠物格式的原创桌宠作品，已整理为适合展示、提交和分享的 GitHub 画廊。
+**English** | [简体中文](./README.zh-CN.md)
 
-A polished collection of Codex-compatible desktop pets prepared for submission, sharing, and GitHub display.
+A curated gallery of Codex-compatible desktop pets, packaged for preview, submission, and public sharing.
 
-## 中文
+This repository contains polished pet assets, preview sheets, and submission-ready packages for the Codex desktop pet ecosystem. Each pet is organized as a standalone work with its own metadata, transparent spritesheet, and visual preview.
 
-### 作品
+## Gallery
 
-| 作品 | 风格 | 预览 |
+| Pet | Concept | Preview |
 | --- | --- | --- |
-| [Xiao Tian](./xiao-tian) | 黑色卫衣代码搭子 | ![Xiao Tian](./xiao-tian/assets/contact-sheet.png) |
-| [Xiao Tian Academy](./xiao-tian-academy) | 校服开衫软萌桌宠 | ![Xiao Tian Academy](./xiao-tian-academy/assets/contact-sheet.png) |
-| [Liora](./liora) | 浅色仙气裙装桌宠 | ![Liora](./liora/assets/contact-sheet.png) |
+| [Xiao Tian](./xiao-tian) | A dark-hoodie coding companion with a compact chibi silhouette and expressive desktop-friendly actions. | ![Xiao Tian](./xiao-tian/assets/contact-sheet.png) |
+| [Xiao Tian Academy](./xiao-tian-academy) | A soft school-uniform companion with cardigan styling, gentle expressions, and a clean toy-like finish. | ![Xiao Tian Academy](./xiao-tian-academy/assets/contact-sheet.png) |
+| [Liora](./liora) | A graceful fairy-dress companion with a light fantasy mood, long dark hair, and elegant idle poses. | ![Liora](./liora/assets/contact-sheet.png) |
 
-### 提交包
+## Repository Structure
 
-可直接提交的 `.zip` 文件在：
+```text
+.
+├── xiao-tian/
+│   ├── pet.json
+│   ├── spritesheet.webp
+│   └── assets/contact-sheet.png
+├── xiao-tian-academy/
+│   ├── pet.json
+│   ├── spritesheet.webp
+│   └── assets/contact-sheet.png
+└── liora/
+    ├── pet.json
+    ├── spritesheet.webp
+    └── assets/contact-sheet.png
+```
+
+## Format
+
+All pets follow the Codex desktop pet atlas format:
+
+- `pet.json` metadata at the pet folder root
+- `spritesheet.webp` transparent animation atlas
+- `1536 x 1872` atlas size
+- `8` columns by `9` rows
+- transparent background for desktop overlay use
+
+## Submission Packages
+
+Submission-ready zip files are available locally in:
 
 ```text
 ../pet-submit-packages-premium
 ```
 
-每个 zip 根目录只包含：
+Each zip package contains only the files required by the pet submission system:
 
 - `pet.json`
 - `spritesheet.webp`
 
-### 格式
+## Notes
 
-所有宠物都使用 Codex 桌宠图集格式：`1536 x 1872`，透明背景，8 列 x 9 行。
-
-## English
-
-### Pets
-
-| Pet | Mood | Preview |
-| --- | --- | --- |
-| [Xiao Tian](./xiao-tian) | dark hoodie coding companion | ![Xiao Tian](./xiao-tian/assets/contact-sheet.png) |
-| [Xiao Tian Academy](./xiao-tian-academy) | soft school-uniform coding companion | ![Xiao Tian Academy](./xiao-tian-academy/assets/contact-sheet.png) |
-| [Liora](./liora) | graceful fairy-dress companion | ![Liora](./liora/assets/contact-sheet.png) |
-
-### Upload Packages
-
-Ready-to-submit `.zip` files are in:
-
-```text
-../pet-submit-packages-premium
-```
-
-Each zip contains only:
-
-- `pet.json`
-- `spritesheet.webp`
-
-### Format
-
-All pets use the Codex desktop pet atlas format: `1536 x 1872`, transparent background, 8 columns by 9 rows.
+These pets are designed for small floating desktop use, so the silhouettes, motion loops, and preview framing are optimized for readability at compact sizes.
