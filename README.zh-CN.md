@@ -1,6 +1,9 @@
 # Codex 桌宠画廊
 
-[English](./README.md) | **简体中文**
+<p align="center">
+  <a href="./README.en.md">English</a> ·
+  <a href="./README.zh-CN.md"><strong>简体中文</strong></a>
+</p>
 
 这是一个面向 Codex 桌面宠物生态整理的原创桌宠画廊，包含可预览、可提交、可公开分享的桌宠资源。
 
@@ -10,26 +13,26 @@
 
 | 作品 | 设定 | 预览 |
 | --- | --- | --- |
-| [Xiao Tian](./xiao-tian) | 黑色卫衣代码搭子，体型小巧，轮廓清晰，动作表情适合桌面悬浮展示。 | ![Xiao Tian](./xiao-tian/assets/contact-sheet.png) |
-| [Xiao Tian Academy](./xiao-tian-academy) | 校服开衫风格桌宠，整体气质柔和可爱，带有干净精致的玩偶感。 | ![Xiao Tian Academy](./xiao-tian-academy/assets/contact-sheet.png) |
+| [小天](./xiao-tian) | 深色连帽衫风格的编程伙伴，拥有紧凑的 Q 版轮廓和富有表现力的桌面友好动作。 | ![小天](./xiao-tian/assets/contact-sheet.png) |
+| [小天校服](./xiao-tian-academy) | 校服开衫风格桌宠，整体气质柔和可爱，带有干净精致的玩偶感。 | ![小天校服](./xiao-tian-academy/assets/contact-sheet.png) |
 | [Liora](./liora) | 浅色仙气裙装桌宠，长黑发、轻幻想气质，动作以优雅安静为主。 | ![Liora](./liora/assets/contact-sheet.png) |
 
 ## 仓库结构
 
 ```text
 .
-├── xiao-tian/
-│   ├── pet.json
-│   ├── spritesheet.webp
-│   └── assets/contact-sheet.png
-├── xiao-tian-academy/
-│   ├── pet.json
-│   ├── spritesheet.webp
-│   └── assets/contact-sheet.png
-└── liora/
-    ├── pet.json
-    ├── spritesheet.webp
-    └── assets/contact-sheet.png
+|-- xiao-tian/
+|   |-- pet.json
+|   |-- spritesheet.webp
+|   `-- assets/contact-sheet.png
+|-- xiao-tian-academy/
+|   |-- pet.json
+|   |-- spritesheet.webp
+|   `-- assets/contact-sheet.png
+`-- liora/
+    |-- pet.json
+    |-- spritesheet.webp
+    `-- assets/contact-sheet.png
 ```
 
 ## 资源格式
